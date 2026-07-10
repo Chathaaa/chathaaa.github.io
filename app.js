@@ -134,7 +134,17 @@ function renderProjects(filter = "All") {
     card.style.animationDelay = `${idx * 80}ms`;
 
     const title = document.createElement("h3");
-    title.textContent = project.title;
+    if (project.liveUrl) {
+      const titleLink = document.createElement("a");
+      titleLink.className = "project-title-link";
+      titleLink.href = project.liveUrl;
+      titleLink.target = "_blank";
+      titleLink.rel = "noopener noreferrer";
+      titleLink.textContent = project.title;
+      title.appendChild(titleLink);
+    } else {
+      title.textContent = project.title;
+    }
     card.appendChild(title);
 
     if (project.role) {
