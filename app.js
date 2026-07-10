@@ -144,6 +144,13 @@ function renderProjects(filter = "All") {
       card.appendChild(role);
     }
 
+    if (project.statusNote) {
+      const status = document.createElement("p");
+      status.className = "project-status";
+      status.textContent = project.statusNote;
+      card.appendChild(status);
+    }
+
     const summary = document.createElement("p");
     summary.textContent = project.summary;
     card.appendChild(summary);
