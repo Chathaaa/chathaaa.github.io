@@ -39,8 +39,9 @@ function mount(root, model) {
     boundingbox: model.bounds, keepaspectratio: true, axis: false, grid: false,
     showCopyright: false, showNavigation: false, pan: { enabled: false }, zoom: { enabled: false },
     resize: { enabled: false }, keyboard: { enabled: false },
+    point: { showInfobox: false },
   });
-  const fixed = { fixed: true, highlight: false };
+  const fixed = { fixed: true, highlight: false, showInfobox: false };
   const grid = { ...fixed, strokeColor: "#d0dbd4", strokeWidth: 1, layer: 1 };
   if (reflection) {
     // Stop each grid line at usable nodes, so the margin never suggests
