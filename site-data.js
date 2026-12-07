@@ -1,101 +1,99 @@
+
 window.portfolioData = {
   person: {
     name: "Gurshawn Chatha",
-    roleLabel: "Frontend-Focused Software Engineer",
-    headline: "Frontend-focused software engineer building React, TypeScript, and Node.js products with AI integrations and real-time systems",
-    heroCopy: "I build interactive web products that turn complex workflows into clear user experiences, with a focus on React, TypeScript, Node.js, API integrations, real-time systems, and practical AI features.",
-    about: "I'm a frontend-focused software engineer who enjoys building interactive web products and turning complex systems into clear user experiences. I primarily work with React, TypeScript, JavaScript, and Node.js, with experience across APIs, real-time systems, asynchronous workflows, and AI integrations. At Derivita, I've built and maintained more than 1,000 production interactive components used by students in live classroom environments. Outside of work, I've built products including Rockin Rare Collectibles' customer website and inventory intake platform, as well as SyncSong, a collaborative real-time music application. I'm especially interested in product-focused engineering roles involving interactive interfaces, practical AI features, and technically interesting user experiences.",
+    roleLabel: "Mathematics · Technology · Creative Problem Solving",
+    headline: "Hi, I'm Shawn.",
+
+    heroCopy: `I studied mathematics at UC Irvine and have spent the last five years developing interactive educational content at Derivita.
+
+I enjoy figuring out how things work, exploring new ideas, and building things that I find interesting or useful. This website is a collection of some of that work.`,
+
+    about: `My background is in mathematics, but much of my professional experience has involved finding ways to apply it through technology.
+
+At Derivita, I've developed and maintained over 1,000 interactive mathematical learning components. Some of my favorite projects have involved taking traditional classroom activities and figuring out how to make them work digitally. I've also helped create reusable mathematical tools that other implementers use and adapt.
+
+Over time, I've taken on project coordination and contractor management responsibilities alongside my implementation work.
+
+Outside of work, I'm interested in sports, music, chess, travel, gaming, and emerging technology. I enjoy working on side projects that give me an opportunity to explore those interests or solve problems I've come across.`,
+
     email: "shawnchatha@gmail.com",
-    contactHeadline: "Let's build something useful.",
-    contactCopy: "Available for frontend and product-focused software engineering opportunities.",
-    skillGroups: [
-      {
-        group: "Top Skills",
-        items: ["TypeScript", "Node.js", "React", "API Integration", "JavaScript"]
-      },
-      {
-        group: "Frontend",
-        items: ["React", "Next.js", "Vite", "Responsive UI Design", "State Management", "JSXGraph"]
-      },
-      {
-        group: "Backend",
-        items: ["Node.js", "Express", "REST APIs", "WebSockets", "BullMQ Workers"]
-      },
-      {
-        group: "APIs & Integration",
-        items: ["OpenAI API", "Stripe Checkout", "GitHub API", "GitHub Apps", "Discord Webhooks", "Spotify API", "Apple Music (MusicKit)", "OAuth 2.0"]
-      },
-      {
-        group: "Data & Tools",
-        items: ["PostgreSQL", "Prisma", "Redis", "Docker", "Render", "Vercel", "Git", "GitHub"]
-      }
-    ],
-    likes: [
-      "Interactive interfaces and technically interesting UX",
-      "Practical AI features that support real workflows",
-      "Real-time systems and synchronization challenges",
-      "API integrations, automation, and auth flows",
-      "Reliability work and edge-case handling"
-    ],
+
+    contactHeadline: "Get in touch",
+
+    contactCopy:
+      "I'm currently exploring new career opportunities and am always interested in hearing about interesting projects. Feel free to reach out if you'd like to connect.",
+
     socialLinks: [
-      { label: "GitHub", url: "https://github.com/chathaaa" },
-      { label: "LinkedIn", url: "https://www.linkedin.com/in/gurshawnchatha/" }
-    ]
+      {
+        label: "GitHub",
+        url: "https://github.com/chathaaa",
+      },
+      {
+        label: "LinkedIn",
+        url: "https://www.linkedin.com/in/gurshawnchatha/",
+      },
+    ],
   },
+
   seo: {
-    siteTitle: "Gurshawn Chatha | Frontend-Focused Software Engineer",
-    description: "Frontend-focused software engineer building React, TypeScript, and Node.js products with AI integrations, real-time systems, API integrations, and product-focused UI.",
+    siteTitle:
+      "Gurshawn Chatha | Mathematics, Technology & Creative Problem Solving",
+
+    description:
+      "Personal website of Gurshawn Chatha, a mathematics graduate with five years of experience in interactive educational content, independent product development, and technology.",
+
     siteUrl: "https://chathaaa.github.io/",
-    previewImage: "https://chathaaa.github.io/preview-card.png"
+    previewImage: "https://chathaaa.github.io/preview-card.png",
   },
+
   projects: [
     {
-      title: "Rockin Rare Collectibles - Ecommerce + Inventory Intake System",
-      role: "Full-Stack Developer (Client Project)",
-      summary: "Built a two-part software system for a trading card ecommerce business: a public Next.js storefront and an internal inventory intake router for scanned-card operations.",
+      title: "Rockin Rare Collectibles",
+
+      role: "Co-founded business",
+
+      summary:
+        "A trading-card business I co-founded. I built our online storefront and developed tools to simplify how we identify, price, purchase, and manage cards.",
+
       highlights: [
-        "Built a public Next.js storefront with searchable inventory, product pages, cart checkout, Stripe payments, Sell/Trade photo intake, and Rare Radar wishlists.",
-        "Built an internal Card Intake Router for batch scan imports, image normalization, duplicate detection, AI-assisted card matching, pricing, routing, and review workflows.",
-        "Integrated the storefront with protected public-safe inventory APIs for product data, signed images, seller quotes, reservations, sales write-backs, and Rare Radar matches.",
-        "Implemented scanner and upload workflows for card-image intake, including front/back pairing, local scanner-agent tooling, and S3/R2-compatible image storage support.",
-        "Designed rule-based routing and marketplace draft generation for SITE, TCGPLAYER, EBAY, BUNDLE, HOLD_REVIEW, and DO_NOT_LIST outcomes."
+        "Built an inventory intake system using AI-assisted card identification.",
+        "Developed a system for generating customer cash and trade-in quotes.",
+        "Created internal tools to reduce manual work and simplify day-to-day operations.",
       ],
-      category: "Ecommerce + Operations",
-      tags: ["TypeScript", "Next.js", "React", "Node.js", "OpenAI API", "Stripe", "Prisma", "PostgreSQL", "Redis", "BullMQ"],
+
+      tags: [
+        "Product development",
+        "Business operations",
+        "AI integration",
+      ],
+
       liveUrl: "https://rockinrarecollectibles.com",
-      repoUrl: ""
+      repoUrl: "",
     },
+
     {
-      title: "SyncSong - Cross-Platform Real-Time Music Sync App",
-      role: "Full-Stack Developer (Personal Project)",
-      summary: "Listen together across Spotify and Apple Music with a shared queue and real-time playback sync.",
+      title: "SyncSong",
+
+      role: "Independent project",
+
+      summary:
+        "A music application I built around the idea of letting people listen to music together, even if they use different streaming services.",
+
       highlights: [
-        "Built a real-time music listening app enabling Spotify and Apple Music users to share synchronized playback across platforms.",
-        "Implemented host-authoritative WebSocket architecture for low-latency playback control and queue management.",
-        "Designed an event-based message protocol (PLAY, PAUSE, ADD_TRACK, REORDER) to keep room state consistent.",
-        "Debugged cross-SDK edge cases (auto-pause / auto-skip) and fixed desync issues by refactoring event flow.",
-        "Implemented periodic state reconciliation + host resync to correct playback drift across clients."
+        "Created shared listening sessions and collaborative queues.",
+        "Integrated Spotify and Apple Music.",
+        "Developed real-time playback synchronization and handled conflicting user actions.",
       ],
-      category: "Real-Time Web App",
-      tags: ["JavaScript", "Node.js", "React", "WebSockets", "Vite", "Render", "Vercel", "Spotify API", "Apple Music (MusicKit)", "OAuth"],
+
+      tags: [
+        "Music",
+        "Interaction design",
+        "Product development",
+      ],
+
       liveUrl: "https://sync-song-opal.vercel.app/",
-      repoUrl: ""
+      repoUrl: "",
     },
-    {
-      title: "Release Sanity - GitHub PR Risk Analysis Tool",
-      role: "Full-Stack Developer (Personal Project)",
-      statusNote: "Archived: no longer actively supported. The live demo may take a moment to wake up because it runs on a free server.",
-      summary: "Auto-generate a PR 'what changed + what might be risky' summary and checklist before merge.",
-      highlights: [
-        "Built a GitHub App that analyzes pull request diffs and generates risk summaries before merge.",
-        "Implemented GitHub App integration, OAuth, and webhook processing for real-time pull request updates.",
-        "Designed heuristic-based analysis logic to detect high-risk changes (auth, database, API contracts).",
-        "Built UI to display concise change summaries and actionable release checklists."
-      ],
-      category: "Archived Project",
-      tags: ["TypeScript", "Node.js", "GitHub Apps", "Webhooks", "PostgreSQL", "Vercel"],
-      liveUrl: "https://release-sanity.vercel.app/",
-      repoUrl: ""
-    }
-  ]
+  ],
 };
